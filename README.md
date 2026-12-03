@@ -2,7 +2,7 @@
 
 ## Hi, I'm Abdulilah — aka Hex <br/> <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXU4ZHBwNzhtaHIxbXJreGtwa3VieTRsMGc2bnptdXQxaXp5OWN1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YYKXwQgESbKGk/giphy.gif" height="150"/>
 
-[![Discord Presence](https://lanyard.cnrad.dev/api/904399821580943420?borderRadius=:radius50px&idleMessage=Lowkey%20doing%20something.&hideDecoration=true&showDisplayName=true)](https://discord.com/users/904399821580943420t&)
+[![Discord Presence](https://lanyard.cnrad.dev/api/904399821580943420?showDisplayName=true&bg=1c1c1c&idleMessage=doing%20something)](https://discord.com/users/904399821580943420)
 
 <br/>
 
